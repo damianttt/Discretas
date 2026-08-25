@@ -1,0 +1,17 @@
+origen,destino,tiempo,transbordos,caminata
+Portal Norte,Calle 100,8,0,2
+Calle 100,Calle 72,7,0,1
+Calle 72,Calle 45,6,1,2
+Calle 45,Universidad,5,0,1
+Portal Norte,Calle 72,18,1,3
+Calle 72,Museo,7,0,1
+Museo,Universidad,8,0,2
+Calle 100,Museo,12,1,2
+Calle 45,Centro,5,0,1
+Centro,Universidad,6,1,2
+Universidad,Calle 45,5,0,1
+Calle 45,Calle 72,6,1,2
+Calle 72,Calle 100,7,0,1
+Calle 100,Portal Norte,8,0,2
+Universidad,Museo,8,0,2
+Museo,Calle 72,7,0,1
